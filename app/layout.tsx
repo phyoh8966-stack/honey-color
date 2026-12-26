@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const SITE_URL = "https://midnight-color.vercel.app";
+const SITE_URL = "https://honey-color.vercel.app";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -46,7 +46,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="antialiased selection:bg-[#C0CAD8]/30 selection:text-[#FFFDF7]">
+      <body className="antialiased selection:bg-[#C89B54]/35 selection:text-[#3E3228]">
         {children}
       </body>
     </html>
