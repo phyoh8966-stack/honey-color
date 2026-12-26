@@ -71,7 +71,7 @@ function TypewriterText({
     <span className={className}>
       {displayed}
       {showCursor && isTyping && (
-        <span className="ml-0.5 inline-block h-[0.9em] w-[1.5px] animate-pulse bg-[#C0CAD8] align-middle" />
+        <span className="ml-0.5 inline-block h-[0.9em] w-[1.5px] animate-pulse bg-[#E5C27D] align-middle" />
       )}
     </span>
   );
@@ -153,7 +153,7 @@ export default function Hero({
   return (
     <section
       onClick={handlePlayVideo}
-      className="relative flex min-h-[100dvh] w-full cursor-pointer flex-col overflow-hidden bg-[#0F1B30] text-center text-white"
+      className="relative flex min-h-[100dvh] w-full cursor-pointer flex-col overflow-hidden bg-[#2A2018] text-center text-[#FAF6EF]"
     >
       {/* Background Video */}
       <video
@@ -170,7 +170,7 @@ export default function Hero({
       {/* Video ပြီးသွားမှ ပေါ်မယ့် နောက်ခံအမှောင်လွှာ + Petals */}
       {showContent && (
         <>
-          <div className="pointer-events-none absolute inset-0 z-[1] bg-[#0B1628]/45 transition-opacity duration-700" />
+          <div className="pointer-events-none absolute inset-0 z-[1] bg-[#2A2018]/45 transition-opacity duration-700" />
           {petals.map((petal, index) => (
             <span
               key={index}
@@ -186,11 +186,11 @@ export default function Hero({
         </>
       )}
 
-      {/* Video မဖွင့်ရသေးခင် အောက်ခြေခလုတ် */}
+      {/* Video မဖွင့်ရသေးခင် အောက်ခြေခလုတ် (TAP TO OPEN - Honey Natural Style) */}
       {!hasStarted && !showContent && (
         <div className="pointer-events-none absolute inset-x-0 bottom-16 z-10 flex justify-center">
-          <span className="rounded-full border border-[#C0CAD8]/80 bg-[#162238]/90 px-8 py-3 text-sm font-medium tracking-[0.18em] text-[#F4F6F9] shadow-xl backdrop-blur-md">
-            {lang === "mm" ? "ဖိတ်စာဖွင့်ရန် နှိပ်ပါ" : "TAP TO OPEN"}
+          <span className="rounded-full border border-[#E5C27D]/85 bg-[#8C6239]/90 px-8 py-3 text-xs font-semibold uppercase tracking-[0.26em] text-[#FAF6EF] shadow-[0_12px_30px_rgba(62,50,40,0.32)] backdrop-blur-md transition duration-300">
+            TAP TO OPEN
           </span>
         </div>
       )}
@@ -206,7 +206,7 @@ export default function Hero({
             className="relative z-10 flex flex-1 flex-col items-center justify-center px-5 pb-12 pt-16"
           >
             {/* 1. Kicker */}
-            <p className="section-kicker min-h-[1.2rem] text-[var(--theme-accent)]">
+            <p className="section-kicker min-h-[1.2rem] text-[#E5C27D]">
               {step >= 1 && (
                 <TypewriterText
                   text={kickerText}
@@ -217,7 +217,7 @@ export default function Hero({
             </p>
 
             {/* 2. Couple Names */}
-            <h1 className="font-display mt-5 min-h-[8rem] text-[2.6rem] font-light leading-[0.95] tracking-[-0.03em] drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)] sm:mt-7 sm:text-7xl md:text-8xl">
+            <h1 className="font-display mt-5 min-h-[8rem] text-[2.6rem] font-light leading-[0.95] tracking-[-0.03em] text-[#FAF6EF] drop-shadow-[0_4px_16px_rgba(42,32,24,0.65)] sm:mt-7 sm:text-7xl md:text-8xl">
               <span className="block min-h-[1em]">
                 {step >= 2 && (
                   <TypewriterText
@@ -228,7 +228,7 @@ export default function Hero({
                 )}
               </span>
 
-              <span className="block min-h-[1.5em] py-2 text-[1.8rem] italic text-[var(--theme-accent)] sm:text-3xl">
+              <span className="block min-h-[1.5em] py-2 text-[1.8rem] italic text-[#E5C27D] sm:text-3xl">
                 {step >= 3 && (
                   <TypewriterText
                     text="&"
@@ -251,7 +251,7 @@ export default function Hero({
             </h1>
 
             {/* 3. Invitation Text */}
-            <p className="mt-5 min-h-[3.2rem] max-w-xs text-[11px] leading-6 tracking-[0.12em] text-white/85 sm:mt-7 sm:text-sm sm:leading-7">
+            <p className="mt-5 min-h-[3.2rem] max-w-xs text-[11px] leading-6 tracking-[0.12em] text-[#FAF6EF]/90 sm:mt-7 sm:text-sm sm:leading-7">
               <span className="block">
                 {step >= 5 && (
                   <TypewriterText
@@ -280,12 +280,12 @@ export default function Hero({
               className="flex flex-col items-center"
             >
               <div className="my-6 flex items-center justify-center gap-3 sm:my-8">
-                <span className="h-[1px] w-10 bg-[#C0CAD8]/60" />
-                <Heart className="h-4 w-4 fill-[#C0CAD8] text-[#C0CAD8]" />
-                <span className="h-[1px] w-10 bg-[#C0CAD8]/60" />
+                <span className="h-[1px] w-10 bg-[#C89B54]/70" />
+                <Heart className="h-4 w-4 fill-[#C89B54] text-[#C89B54]" />
+                <span className="h-[1px] w-10 bg-[#C89B54]/70" />
               </div>
 
-              <p className="mb-3 min-h-[1rem] text-[10px] uppercase tracking-[0.22em] text-white/80 sm:mb-5">
+              <p className="mb-3 min-h-[1rem] text-[10px] uppercase tracking-[0.22em] text-[#FAF6EF]/85 sm:mb-5">
                 {step >= 7 && (
                   <TypewriterText
                     text={dateText}
@@ -306,7 +306,7 @@ export default function Hero({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="relative z-10 pb-5 text-[9px] tracking-[0.25em] text-white/60"
+          className="relative z-10 pb-5 text-[9px] tracking-[0.25em] text-[#FAF6EF]/70"
         >
           {lang === "mm" ? "အောက်သို့ ဆွဲကြည့်ပါ" : "SCROLL TO EXPLORE"}
         </motion.span>
